@@ -25,9 +25,13 @@
 
 
 
-### Journal
+### Journal/Conference
 
 ## International
+
+📖 Lee, H., Kim, S., Sung, W., **Song, S**, Choi, D., Bok, K., & Yoo, J. (2026). CoALANN: Cross-Query Node-Fetch Coalescing for Batched Full-Precision Disk ANN Search. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7432–7436. (https://doi.org/10.1145/3799682.3839908)
+
+📖 Lee, H., Sung, W., Kim, S., **Song, S**, Choi, D., Bok, K., & Yoo, J. (2026). Leave-One-Signature-Out: Auditing Recurrence in Episode-Structured Temporal Benchmarks. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7437–7441. (https://doi.org/10.1145/3799682.3839907)
 
 📖 **Song, S.(first author)**, Lee, H., Lim, J., Bok, K., & Yoo, J. (2026). Robust Dynamic Trust Evaluation Using Snapshot-Based Graph Neural Networks in On-line Social Networks. Neurocomputing, 134904.  (https://doi.org/10.1016/j.neucom.2026.134904)
 
