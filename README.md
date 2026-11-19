@@ -29,32 +29,33 @@
 
 ## International
 
-📖 Lee, H., Kim, S., Sung, W., **Song, S**, Choi, D., Bok, K., & Yoo, J. (2026). CoALANN: Cross-Query Node-Fetch Coalescing for Batched Full-Precision Disk ANN Search. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7432–7436. (https://doi.org/10.1145/3799682.3839908)
+📖 Kim, S., Cho, J., Jeon, J., **Song, S**., Retiti Diop Emane, C., Choi, D., Lee, H., Bok, K., & Yoo, J. (2026). A Frequent Label-Connection Pattern Framework for Graph Stream Summarization. IEEE Access. https://doi.org/10.1109/ACCESS.2026.3755498
 
-📖 Lee, H., Sung, W., Kim, S., **Song, S**, Choi, D., Bok, K., & Yoo, J. (2026). Leave-One-Signature-Out: Auditing Recurrence in Episode-Structured Temporal Benchmarks. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7437–7441. (https://doi.org/10.1145/3799682.3839907)
+📖 Lee, H., Kim, S., Sung, W., **Song, S**., Choi, D., Bok, K., & Yoo, J. (2026). CoALANN: Cross-Query Node-Fetch Coalescing for Batched Full-Precision Disk ANN Search. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7432–7436. https://doi.org/10.1145/3799682.3839908
 
-📖 **Song, S.(first author)**, Lee, H., Lim, J., Bok, K., & Yoo, J. (2026). Robust Dynamic Trust Evaluation Using Snapshot-Based Graph Neural Networks in On-line Social Networks. Neurocomputing, 134904.  (https://doi.org/10.1016/j.neucom.2026.134904)
+📖 Lee, H., Sung, W., Kim, S., **Song, S**., Choi, D., Bok, K., & Yoo, J. (2026). Leave-One-Signature-Out: Auditing Recurrence in Episode-Structured Temporal Benchmarks. Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26), 7437–7441. https://doi.org/10.1145/3799682.3839907
 
-📖 H. Lee(first author), **Song, S.(first author)**,  Choi, D., Lim, J., Bok, K., & Yoo, J. (2026). SSGC: A relaxed semi-streaming framework for Scalable Signed Graph Clustering. Future Generation Computer Systems, 108712. (https://doi.org/10.1016/j.future.2026.108712)
+📖 **Song, S**. (First Author), Lee, H., Lim, J., Bok, K., & Yoo, J. (2026). Robust Dynamic Trust Evaluation Using Snapshot-Based Graph Neural Networks in On-line Social Networks. Neurocomputing, 134904. https://doi.org/10.1016/j.neucom.2026.134904
 
-📖 H. Lee(first author), **Song, S.(first author)**, D. Cha(first author), D. Choi, K. Bok and J. Yoo. (2026). "Cost-Aware Decoupled Optimization for Graph-Based Vector Index Tuning with Adaptive Budget Allocation," in IEEE Access, vol. 14, pp. 69881-69895.  (https://doi.org/10.1109/ACCESS.2026.3689317)
+📖 Lee, H. (First Author), **Song, S**. (First Author), Choi, D., Lim, J., Bok, K., & Yoo, J. (2026). SSGC: A Relaxed Semi-Streaming Framework for Scalable Signed Graph Clustering. Future Generation Computer Systems, 108712. https://doi.org/10.1016/j.future.2026.108712
 
-📖 **Song, S.(first author)**, Seo, J., Retiti Diop Emane, C., Meng, D., Choi, D., Lee, H., Lim, J., Bok, K., & Yoo, J. (2026). "Unsupervised Author Name Disambiguation Method Based on Hybrid Embedding," in IEEE Access, vol. 14, pp. 59721-59733.  ([https://doi: 10.1109/ACCESS.2026.3683408.](https://doi.org/10.1109/ACCESS.2026.3683408))
+📖 Lee, H. (First Author), **Song, S**. (First Author), Cha, D. (First Author), Choi, D., Bok, K., & Yoo, J. (2026). Cost-Aware Decoupled Optimization for Graph-Based Vector Index Tuning with Adaptive Budget Allocation. IEEE Access, 14, 69881–69895. https://doi.org/10.1109/ACCESS.2026.3689317
 
+📖 **Song, S**. (First Author), Seo, J., Retiti Diop Emane, C., Meng, D., Choi, D., Lee, H., Lim, J., Bok, K., & Yoo, J. (2026). Unsupervised Author Name Disambiguation Method Based on Hybrid Embedding. IEEE Access, 14, 59721–59733. https://doi.org/10.1109/ACCESS.2026.3683408
 
-📖 J. Jeon, **Song, S**, D. Choi, J. Lim, K. Bok and J. Yoo, "Efficient Subgraph Matching on Heterogeneous Graphs via Concurrent Graphics Processing Units Processing," in IEEE Access, vol. 13, pp. 194279-194291. (https://doi.org/10.1109/ACCESS.2025.3631641)
+📖 Jeon, J., Song, S., Choi, D., Lim, J., Bok, K., & Yoo, J. (2025). Efficient Subgraph Matching on Heterogeneous Graphs via Concurrent Graphics Processing Units Processing. IEEE Access, 13, 194279–194291. https://doi.org/10.1109/ACCESS.2025.3631641
 
-📖 **Song, S.(first author)**, Choi, J., Cha, D., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2025). Large-Scale Dynamic Graph Processing with Graphic Processing Unit-Accelerated Priority-Driven Differential Scheduling and Operation Reduction. Applied Sciences, 15(6), 3172. (https://doi.org/10.3390/app15063172)
+📖 **Song, S**. (First Author), Choi, J., Cha, D., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2025). Large-Scale Dynamic Graph Processing with Graphic Processing Unit-Accelerated Priority-Driven Differential Scheduling and Operation Reduction. Applied Sciences, 15(6), 3172. https://doi.org/10.3390/app15063172
 
-📖 Lee, H., Baek, J., **Song, S**., Kim, Y., Hwang, H., Lim, J., & Yoo, J. (2025). "Efficient Large Graph Partitioning Scheme Using Incremental Processing in GPU," in IEEE Access, vol. 13, pp. 43889-43903. (https://doi.org/10.1109/ACCESS.2025.3547976)
+📖 Lee, H., Baek, J., **Song, S**., Kim, Y., Hwang, H., Lim, J., & Yoo, J. (2025). Efficient Large Graph Partitioning Scheme Using Incremental Processing in GPU. IEEE Access, 13, 43889–43903. https://doi.org/10.1109/ACCESS.2025.3547976
 
-📖 Retiti Diop Emane, C., **Song, S**., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2024). Anomaly Detection Based on GCNs and DBSCAN in a Large-Scale Graph. Electronics, 13(13). (https://doi.org/10.3390/electronics13132625)
+📖 Retiti Diop Emane, C., **Song, S**S., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2024). Anomaly Detection Based on GCNs and DBSCAN in a Large-Scale Graph. Electronics, 13(13), 2625. https://doi.org/10.3390/electronics13132625
 
-📖 **Song, S.(first author)**, Lee, H., Kim, Y., Lim, J., Choi, D., Bok, K., & Yoo, J. (2024). Graph Processing Scheme Using GPU With Value-Driven Differential Scheduling. IEEE Access, vol. 12, pp. 41590-41600.  (https://doi.org/10.1109/ACCESS.2024.3374513)
+📖 **Song, S**. (First Author), Lee, H., Kim, Y., Lim, J., Choi, D., Bok, K., & Yoo, J. (2024). Graph Processing Scheme Using GPU With Value-Driven Differential Scheduling. IEEE Access, 12, 41590–41600. https://doi.org/10.1109/ACCESS.2024.3374513
 
-📖 Choi, D., Jang, J., **Song, S**., Lee, H., Lim, J., Bok, K., & Yoo, J. (2024). Name Disambiguation Scheme Based on Heterogeneous Academic Sites. Applied Sciences, 14(1), 192. (https://doi.org/10.3390/app14010192)
+📖 Choi, D., Jang, J., **Song, S**., Lee, H., Lim, J., Bok, K., & Yoo, J. (2024). Name Disambiguation Scheme Based on Heterogeneous Academic Sites. Applied Sciences, 14(1), 192. https://doi.org/10.3390/app14010192
 
-📖 Kim, Y., **Song, S**., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2023). Regional Traffic Event Detection Using Data Crowdsourcing. Applied Sciences, 13(16), 9422. (https://doi.org/10.3390/app13169422)
+📖 Kim, Y., **Song, S**., Lee, H., Choi, D., Lim, J., Bok, K., & Yoo, J. (2023). Regional Traffic Event Detection Using Data Crowdsourcing. Applied Sciences, 13(16), 9422. https://doi.org/10.3390/app13169422
 
 📖 Choi, D., Wee, J., **Song, S**., Lee, H., Lim, J., Bok, K., & Yoo, J. (2023). k-NN Query Optimization for High-Dimensional Index Using Machine Learning. Electronics, 12(11), 2375. https://doi.org/10.3390/electronics12112375
 
