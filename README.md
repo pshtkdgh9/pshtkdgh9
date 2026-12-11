@@ -29,7 +29,7 @@
 
 ## International
 
-📖 Retiti Diop Emane, C.; Meng, D.; Cho, J.; Kim, S.; Song, S.; Lim, J.; Bok, K.; Yoo, J. (2026) HIBS: Hybrid Interaction-Centric Learning of Behavioral Evolution and Local Structure for Anomaly Detection in Evolving Heterogeneous Graphs. Appl. Sci. 16, 12297. https://doi.org/10.3390/app162412297
+📖 Retiti Diop Emane, C.; Meng, D.; Cho, J.; Kim, S.; **Song, S**.; Lim, J.; Bok, K.; Yoo, J. (2026) HIBS: Hybrid Interaction-Centric Learning of Behavioral Evolution and Local Structure for Anomaly Detection in Evolving Heterogeneous Graphs. Appl. Sci. 16, 12297. https://doi.org/10.3390/app162412297
 
 📖 Kim, S., Cho, J., Jeon, J., **Song, S**., Retiti Diop Emane, C., Choi, D., Lee, H., Bok, K., & Yoo, J. (2026). A Frequent Label-Connection Pattern Framework for Graph Stream Summarization. IEEE Access. https://doi.org/10.1109/ACCESS.2026.3755498
 
